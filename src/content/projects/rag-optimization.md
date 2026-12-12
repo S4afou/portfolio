@@ -172,14 +172,14 @@ cover:
 
 gallery:
   - src: /projects/rag-optimization/learning-curve.webp
-    alt: Line chart of best and mean fitness across 20 generations of the genetic algorithm.
-    caption: The official 40 × 20 run. Best fitness plateaus after generation 4; the final winner was first scored at generation 1.
+    alt: Official learning curve from the defense deck, showing best and mean fitness by generation.
+    caption: From the defense deck. The official 40 × 20 run. The winner appears at generation 1, and a second run with the same seed reproduced the curve.
   - src: /projects/rag-optimization/baseline-vs-winner.webp
-    alt: Grouped bar chart comparing the frozen baseline and the GA winner on nDCG@10, recall@5 and fitness, with the one-shot human test scores beside it.
-    caption: Human-dev baseline against the winner, then the winner once on human test. The baseline was never scored on test.
+    alt: Defense slide comparing the baseline and the GA winner on human-dev nDCG@10, recall@5, fitness and context tokens.
+    caption: From the defense deck. The winner on human dev, with the same token budget as the baseline. The one-shot human-test scores are in the metrics above.
   - src: /projects/rag-optimization/pipeline.webp
-    alt: Diagram of the retrieval pipeline and the genetic search loop over top_k, candidate depth and fusion weight.
-    caption: One index and one prompt; the GA varies three retrieval genes and scores them on generated dev before the human re-score.
+    alt: Defense slide showing the question going through dense and BM25 retrieval, RRF merge, top-k passages and a fixed Qwen3 model.
+    caption: From the defense deck. The retrieval path. The genetic search varies the three retrieval genes; the prompt and model stay fixed.
 
 repos:
   - label: GitHub repository
