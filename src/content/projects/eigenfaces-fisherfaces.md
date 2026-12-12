@@ -174,5 +174,5 @@ repos:
     status: published
 
 featured: false
-order: 6
+order: 7
 ---

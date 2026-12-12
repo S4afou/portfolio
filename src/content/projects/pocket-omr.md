@@ -193,5 +193,5 @@ repos:
     status: published
 
 featured: true
-order: 1
+order: 2
 ---

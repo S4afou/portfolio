@@ -1,7 +1,7 @@
 # Portfolio: Medjahri Mohammed Safouane
 
 This is my portfolio, a static site for my work as an AI & Data Science engineering student. It has
-six Projects, four of them featured on Home, with AdaIN style transfer and Eigenfaces/Fisherfaces as
+seven Projects, four of them featured on Home, with AdaIN style transfer and Eigenfaces/Fisherfaces as
 full pages. Every Project page carries the full Project name, the research and prior art behind the
 method, the approaches I compared, my own contribution, and a reflection. The About page carries my
 education, experience, leadership, and verified Kaggle certificates. The positioning focuses on
@@ -53,7 +53,7 @@ output and can be served anywhere.
 ```text
 src/
   content.config.ts        content collection + schema wiring
-  content/projects/        one Markdown file per Project (six)
+  content/projects/        one Markdown file per Project (seven)
   lib/                     schema, repository rules, site and background data, skills, focus, contact
   components/              cards, metric grid, contact block, footer/header
   layouts/BaseLayout.astro metadata, navigation, footer

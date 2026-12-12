@@ -283,7 +283,7 @@ describe('content-to-page contract', () => {
     const featured = projects.filter((project) => project.data.featured);
     const archive = pages.find((page) => page.route === 'projects')?.html ?? '';
 
-    expect(projects).toHaveLength(6);
+    expect(projects).toHaveLength(7);
     expect(featured).toHaveLength(4);
 
     for (const project of featured) {

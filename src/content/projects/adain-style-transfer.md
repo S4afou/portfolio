@@ -159,5 +159,5 @@ repos:
     status: published
 
 featured: false
-order: 5
+order: 6
 ---

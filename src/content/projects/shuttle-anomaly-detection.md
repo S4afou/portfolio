@@ -166,6 +166,6 @@ repos:
     url: https://github.com/S4afou/shuttle-nasa-mlops
     status: published
 
-featured: true
-order: 4
+featured: false
+order: 5
 ---

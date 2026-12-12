@@ -14,7 +14,7 @@ export const FOCUS_AREAS: FocusArea[] = [
   {
     index: '02',
     title: 'Natural language processing',
-    body: 'Transcription and emotion from real audio, and text models that have to cope with messy, spoken language rather than clean benchmarks.',
+    body: 'Transcription and emotion from real audio, and retrieval pipelines where the answer depends on the right passage, not just fluent text.',
   },
   {
     index: '03',
